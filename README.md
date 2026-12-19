@@ -28,7 +28,6 @@ A web app made with Navon.
 ## What it uses
 
 - saves its data on the device (browser storage); nothing is sent to a server
-- free libraries inside the page (their licence lines are in the code)
 
 ## Check by hand before publishing
 
@@ -37,7 +36,6 @@ A web app made with Navon.
 | Test 1 | Install it on your phone from its web address (Chrome menu: Install app) | it installs as an app with your icon, not as a shortcut |
 | Test 2 | Open the installed app, then turn on airplane mode and open it again | it still opens and works offline |
 | Test 3 | Add or change something, close the app completely and open it again | what you added is still there |
-| Test 4 | Switch the phone to dark mode | all text can be read |
-| Test 5 | Open it on a small phone and on a computer | nothing sticks out, every button can be tapped |
+| Test 4 | Open it on a small phone and on a computer | nothing sticks out, every button can be tapped |
 
 Navon added the app files to a page that was not made as an app: check it on the phone first.

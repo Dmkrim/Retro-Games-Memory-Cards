@@ -1,5 +1,5 @@
 /* Memory Card Game: works offline (made by Navon). A new version: change the number below. */
-const CACHE = 'nv-app-202612111314';
+const CACHE = 'nv-app-202612192029';
 const FILES = ['./', './index.html', './privacy.html', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
